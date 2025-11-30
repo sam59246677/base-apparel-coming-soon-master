@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Base Apparel | Coming Soon</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="logo">
+      <img src="./images/logo.svg" alt="Base Apparel Logo" />
+    </header>
+
+    <section class="hero"></section>
+
+    <main class="content">
+      <h1><span>We're</span> coming soon</h1>
+      <p>
+        Hello fellow shoppers! We're currently building our new fashion store.
+        Add your email below to stay up-to-date with announcements and our
+        launch deals.
+      </p>
+
+      <form id="email-form">
+        <input
+          type="text"
+          id="email-input"
+          placeholder="Email Address"
+        />
+        <button type="submit" id="submit-btn">
+          <img src="./images/icon-arrow.svg" alt="Submit" />
+        </button>
+        <img src="./images/icon-error.svg" class="error-icon" id="error-icon" />
+        <small id="error-message"></small>
+      </form>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
